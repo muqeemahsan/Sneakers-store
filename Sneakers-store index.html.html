@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sneaker Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+    /* General */
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #000000, #1a1a2e);
+        color: #fff;
+    }
+
+    /* Header */
+    header {
+        background: #fff;
+        color: #111;
+        text-align: center;
+        padding: 40px 20px;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        box-shadow: 0 4px 20px rgba(255,255,255,0.1);
+        position: relative;
+        overflow: hidden;
+    }
+    header h1 {
+        font-size: 2.5em;
+        margin: 0;
+        background: linear-gradient(90deg, #ff416c, #ff4b2b);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    header p {
+        color: #555;
+        margin-top: 10px;
+        font-weight: 500;
+    }
+
+    /* Container */
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    /* Card */
+    .card {
+        background: #111;
+        border-radius: 20px;
+        width: 250px;
+        text-align: center;
+        padding: 20px;
+        box-shadow: 0 4px 15px rgba(255,255,255,0.05);
+        transition: transform 0.3s, box-shadow 0.3s;
+        position: relative;
+        overflow: hidden;
+    }
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px #ff416c, 0 0 30px #ff4b2b;
+    }
+    .card img {
+        width: 100%;
+        border-radius: 15px;
+        margin-bottom: 15px;
+        transition: transform 0.3s;
+    }
+    .card img:hover {
+        transform: scale(1.1);
+    }
+    .card h3 {
+        margin: 10px 0 5px;
+        color: #fff;
+    }
+    .card p {
+        margin: 5px 0 15px;
+        font-weight: bold;
+        color: #ff416c;
+    }
+
+    /* WhatsApp Button */
+    .whatsapp-btn {
+        display: inline-block;
+        padding: 12px 20px;
+        background: #25D366;
+        color: #fff;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: transform 0.2s, background 0.3s;
+    }
+    .whatsapp-btn:hover {
+        transform: scale(1.1);
+        background: #1ebe5d;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 25px;
+        color: #aaa;
+        font-size: 0.9em;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+        .card {
+            width: 90%;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Sneaker Store</h1>
+</header>
+
+<div class="container">
+    <!-- Product 1 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/250x150.png?text=Sneaker+1" alt="Sneaker 1">
+        <h3>Nike Air Max</h3>
+        <p>PKR 100,000</p>
+        <a href="https://wa.me/923052051558?text=Hello!%20I%20want%20to%20order%20Nike%20Air%20Max" target="_blank" class="whatsapp-btn">Order on WhatsApp</a>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/250x150.png?text=Sneaker+2" alt="Sneaker 2">
+        <h3>Adidas Ultraboost</h3>
+        <p>PKR 14,000</p>
+        <a href="https://wa.me/923052051558?text=Hello!%20I%20want%20to%20order%20Adidas%20Ultraboost" target="_blank" class="whatsapp-btn">Order on WhatsApp</a>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/250x150.png?text=Sneaker+3" alt="Sneaker 3">
+        <h3>Puma RS-X</h3>
+        <p>PKR 10,500</p>
+        <a href="https://wa.me/923052051558?text=Hello!%20I%20want%20to%20order%20Puma%20RS-X" target="_blank" class="whatsapp-btn">Order on WhatsApp</a>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 Sneaker Store | All Rights Reserved
+</footer>
+
+</body>
+</html>
